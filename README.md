@@ -1,5 +1,3 @@
 # Portfolio
-jkhknmmkhhkhkhhkhk
-kjhkjhkjhkjhkjhkjh
-kjkuhkjhkhgmhbmhbmhmhbmhbmh
-jbkjgiu
+## IT SKILLS ##
+### VALENTE ###
